@@ -5,6 +5,7 @@ async function findUnityHub() {
         Deno.env.get("UNITY_HUB_PATH"),
         "C:/Program Files/Unity Hub/Unity Hub.exe", // Windows default
         "/Applications/Unity Hub.app/Contents/MacOS/Unity Hub", // macOS default
+        "/usr/bin/unityhub", // Most common Linux path
     ].filter((path): path is string => !!path);
 
     for (const hubPath of possibleHubPaths) {
