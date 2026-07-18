@@ -73,7 +73,8 @@ async function findUnityExecutable(version: string): Promise<string | null> {
     // Scan known Unity installation directories
     const unityDirs = [
         `C:/Program Files/Unity/Hub/Editor/${version}/Editor/Unity.exe`,
-        `/Applications/Unity/Hub/Editor/${version}/Unity.app/Contents/MacOS/Unity`
+        `/Applications/Unity/Hub/Editor/${version}/Unity.app/Contents/MacOS/Unity`,
+        `${Deno.env.get("HOME")}/Unity/Hub/Editor/${version}/Editor/Unity`
     ];
     
     for (const path of unityDirs) {
