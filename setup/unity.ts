@@ -22,7 +22,7 @@ async function findUnityHub() {
             continue
         }
 
-        const validEditor = await fs.exists(hubInput) && path.extname(hubInput) === '.exe'
+        const validEditor = await fs.exists(hubInput)
         if (!validEditor) {
             console.log("Editor executeable path is not valid. Try again.")
             continue
