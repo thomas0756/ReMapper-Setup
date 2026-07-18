@@ -15,7 +15,7 @@ async function findUnityHub() {
 
     console.log("Unity Hub could not be found.")
     while (true) {
-        const hubInput = prompt("Please enter the path to your Unity Hub executeable:")
+        const hubInput = prompt("Please enter the path to your Unity Hub executable:")
 
         if (!hubInput) {
             console.log("Invalid input. Try again.")
@@ -24,7 +24,7 @@ async function findUnityHub() {
 
         const validEditor = await fs.exists(hubInput)
         if (!validEditor) {
-            console.log("Editor executeable does not exist. Try again.")
+            console.log("Editor executable does not exist. Try again.")
             continue
         }
 
