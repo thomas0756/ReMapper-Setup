@@ -24,7 +24,7 @@ async function findUnityHub() {
 
         const validEditor = await fs.exists(hubInput)
         if (!validEditor) {
-            console.log("Editor executeable path is not valid. Try again.")
+            console.log("Editor executeable does not exist. Try again.")
             continue
         }
 
